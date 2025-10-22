@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="whole">
+
+        <!-- Timer Display Section -->
+        <section id="timer-display">
+            <div id="co">
+                <h1 id="sum">00:00:00</h1>
+            </div>
+        </section>
+
+        <!-- Buttons Section -->
+        <section id="controls">
+            <div id="three">
+                <button id="btn1" onclick="startStop()">Start</button>
+                <button id="btn2" onclick="pause()">Pause</button>
+                <button id="btn3" onclick="reset()">Reset</button>
+                <button id="btn4" onclick="lap()">Lap</button>
+            </div>
+        </section>
+
+        <!-- Laps Section -->
+        <section id="laps">
+            <h3>Laps</h3>
+            <ul id="lapList"></ul>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
